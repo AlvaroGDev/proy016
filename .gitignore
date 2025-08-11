@@ -1,0 +1,14 @@
+# Backend (Spring)
+back/target/
+back/.settings/
+back/.project
+back/.classpath
+
+# Frontend (Angular)
+front/node_modules/
+front/dist/
+front/.angular/cache
+
+# General
+.DS_Store
+*.log
